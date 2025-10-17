@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+.body {
+    font-family: "EB Garamond", sans-serif;
+    color: #5C4033;
+    line-height: normal;
+    height: 200x;
+    background-color: #fff8f0;
+}
+
+.container {
+    max-width:1100px ;
+    margin: 0 auto;
+    padding: 0 15px ;
+}
+
+.main-header {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5) ;
+    position: sticky;
+    top: 0;
+    background-color: #5C4033;
+    padding: 20px 0;
+}
+
+.mainav a {
+    text-decoration: none;
+}
+
+.mainav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    color: #da8735;
+    font-weight: 800;
+    font-size: larger;
+}
+
+.logo:hover {
+    color: #1A5F7A;
+}
+
+.logo-image {
+    width: 30px;
+    height: 30px;
+}
+
+.links ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.links a {
+    color:#6a7411;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+}
+
+.links a:hover {
+    color: #666666;
+    border-bottom-color: #666666;
+}
+
+.main {
+    margin: 200px ;
+    padding: 30px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background-color: #808080;
+}
+
+#center-container{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-image img {
+    width: 200px;
+    object-fit: contain;
+}
+
+.main-info {
+    color: #333333;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.main-info .main-button {
+    text-decoration: none;
+    background-color: #1A1F71;
+    color: #E69A4D;
+    padding: 12px;
+    width: max-content;
+    border-radius: 3px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.main-info {
+    color: #4A4A4A;
+}
+
+.main-info a i {
+    width: 15px;
+}
+
+.main-button {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-info .main-button:hover {
+    background-color: #1e2497;
+}
+
+/* --- responsive page  --- */
+/* Mobile Version */
+@media only screen and (max-width: 
+956px) {
+    .main-nav{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .main {
+        flex-direction: column;
+        margin: 20px;
+    }
+
+    .main-image img {
+        width: 140px;
+    }
+
+    .main-info h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .main-info {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-info p {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+
+}
